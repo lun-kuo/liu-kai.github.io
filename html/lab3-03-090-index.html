@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>制作数字展销平台首页——春韵2.0</title>
+    <link type="text/css" rel="stylesheet" href="../css/lab3-03-090-index.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <img src="../image/lab2-image/image-logo.png" alt="logo">
+            春韵数字展销平台
+        </div>
+        <ul class="nav">
+            <li>首页</li>
+            <li>图书分类</li>
+            <li>热门推荐</li>
+            <li>新书上市</li>
+            <li>关于我们</li>
+            <li><a href="#login">登录</a></li>
+            <li><a href="#register">注册</a></li>
+        </ul>
+    </div>
+
+    <div id="login" class="modal-wrapper">
+        <div class="modal-box">
+            <a href="#" class="close-btn">&times;</a>
+            <div class="login-header">
+                <ul class="tab-nav">
+                    <li><a href="#login" class="active">密码登录</a></li>
+                </ul>
+            </div>
+
+            <div class="form-box" id="loginForm">
+                <div class="form">
+                    <input type="text" id="loginUser" placeholder="手机号/昵称/邮箱">
+                    <input type="password" id="loginPwd" placeholder="密码">
+                </div>
+                <p class="agree">登录即同意 <a href="#">用户协议、隐私政策</a></p>
+                <div class="but">
+                    <input type="button" value="登录" onclick="userLogin()">
+                </div>
+                <ul class="opt-list">
+                    <li><a href="#register">立即注册</a></li>
+                    <li><a href="#">忘记密码</a></li>
+                </ul>
+            </div> 
+
+            <div class="login-footer">
+                <ul>
+                    <li><img src="../image/lab3-image/image-weixin.webp" alt="微信"></li>
+                    <li><img src="../image/lab3-image//image-qq.jpg" alt="QQ"></li>
+                    <li><img src="../image/lab3-image/image-weibo.png" alt="微博"></li>
+                    <li><img src="../image/lab3-image/image-zhifubao.jpeg" alt="支付宝"></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="register" class="modal-wrapper">
+        <div class="modal-box">
+            <a href="#" class="close-btn">&times;</a>
+            <div class="login-header">
+                <ul class="tab-nav">
+                    <li><a href="#register" class="active">用户注册</a></li>
+                </ul>
+            </div>
+
+            <div class="form-box">
+                <div class="form">
+                    <input type="text" id="regUser" placeholder="请输入用户名">
+                    <input type="password" id="regPwd" placeholder="请输入密码">
+                    <input type="password" id="regPwd2" placeholder="请确认密码">
+                </div>
+                <p class="agree">注册即同意 <a href="#">用户协议、隐私政策</a></p>
+                <div class="but">
+                    <input type="button" value="注册" onclick="userRegister()">
+                </div>
+                <ul class="opt-list">
+                    <li><a href="#login">已有账号？去登录</a></li>
+                </ul>
+            </div>
+
+            <div class="login-footer">
+                <ul>
+                    <li><img src="../image/lab3-image/image-weixin.webp" alt="微信"></li>
+                    <li><img src="../image/lab3-image/image-qq.jpg" alt="QQ"></li>
+                    <li><img src="../image/lab3-image/image-weibo.png" alt="微博"></li>
+                    <li><img src="../image/lab3-image/image-zhifubao.jpeg" alt="支付宝"></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="left">
+            <h3>图书分类</h3>
+            <ul>
+                <li>哲学、宗教</li>
+                <li>政治、法律</li>
+                <li>军事、经济</li>
+                <li>文字、艺术</li>
+                <li>历史、地理</li>
+                <li>天文学</li>
+                <li>医药、卫生</li>
+                <li>计算机科学</li>
+                <li>航空航天</li>
+                <li>自然科学</li>
+            </ul>
+        </div>
+
+        <div class="middle">
+            <h3>图书展示</h3>
+            <div class="book-grid">
+                <div class="book-item">
+                    <img src="../image/lab2-image/image-htmlcssjavascript.jpg" alt="图书封面" class="book-img">
+                    <div class="hover-info">点击查看详情</div>
+                    <p>web设计与实训</p>
+                </div>
+                <div class="book-item">
+                    <img src="../image/lab2-image/image-openclaw.jpg" alt="图书封面" class="book-img">
+                    <div class="hover-info">点击查看详情</div>
+                    <p>秒懂openclaw</p>
+                </div>
+                <div class="book-item">
+                    <img src="../image/lab2-image/image-doubao.jpg" alt="图书封面" class="book-img">
+                    <div class="hover-info">点击查看详情</div>
+                    <p>豆包全场景应用</p>
+                </div>
+                <div class="book-item">
+                    <img src="../image/lab2-image/image-harrypotter.webp" alt="图书封面" class="book-img">
+                    <div class="hover-info">点击查看详情</div>
+                    <p>哈利波特系列</p>
+                </div>
+                <div class="book-item">
+                    <img src="../image/lab2-image/image-hongloumeng.jpg" alt="图书封面" class="book-img">
+                    <div class="hover-info">点击查看详情</div>
+                    <p>红楼梦</p>
+                </div>
+                <div class="book-item">
+                    <img src="../image/lab2-image/image-bubaichi.jpg" alt="图书封面" class="book-img">
+                    <div class="hover-info">点击查看详情</div>
+                    <p>爱上读论语</p>
+                </div>
+            </div>
+
+            <div class="hot">
+                <h3>热门推荐</h3>
+                <div class="hot-item">
+                    <img src="../image/lab2-image/image-xiyuoji.jpg" alt="热门1">
+                    <p>西游记</p>
+                </div>
+                <div class="hot-item">
+                    <img src="../image/lab2-image/image-jinyong.jpg" alt="热门2">
+                    <p>射雕英雄传</p>
+                </div>
+                <div class="hot-item">
+                    <img src="../image/lab2-image/image-ming.jpg" alt="热门3">
+                    <p>明朝那些事儿</p>
+                </div>
+            </div>
+
+            <div class="new-book">
+                <h3>新书上市</h3>
+                <table>
+                    <tr>
+                        <td>书名</td>
+                        <td>出版社</td>
+                        <td>作者</td>
+                        <td>价格</td>
+                        <td>时间</td>
+                    </tr>
+                    <tr>
+                        <td>昆仑约定</td>
+                        <td>人民文学出版社</td>
+                        <td>毕淑敏</td>
+                        <td>79.00元</td>
+                        <td>2025年3月</td>
+                    </tr>
+                    <tr>
+                        <td>人呐</td>
+                        <td>北京日报出版社</td>
+                        <td>莫言</td>
+                        <td>39.80元</td>
+                        <td>2026年4月</td>
+                    </tr>
+                    <tr>
+                        <td>DeepSeek极简入门与应用</td>
+                        <td>电子工业出版社</td>
+                        <td>孟健</td>
+                        <td>49.80元</td>
+                        <td>2025年2月</td>
+                    </tr>
+                    <tr>
+                        <td>妙探寻凶</td>
+                        <td>中信出版社</td>
+                        <td>卡伯、吴非</td>
+                        <td>58.00元</td>
+                        <td>2025年5月</td>
+                    </tr>
+                    <tr>
+                        <td>活出生命的意义</td>
+                        <td>华夏出版社</td>
+                        <td>吕娜</td>
+                        <td>36.00元</td>
+                        <td>2022年2月</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="right">
+            <h3>促销信息</h3>
+            <hr align="center" color="black">
+            <p>满100减20</p>
+            <p>新用户立减10元</p>
+            <p>会员享8折</p>
+            <p>新人低至0.1元</p>
+            <p>9.9特卖</p>
+            <p>二手书特价</p>
+            <img src="../image/lab2-image/image-ikun.png" alt="代言人" class="right-img">
+        </div>
+    </div>
+
+    <script>
+        function userRegister() {
+            let user = document.getElementById("regUser").value.trim();
+            let pwd = document.getElementById("regPwd").value.trim();
+            let pwd2 = document.getElementById("regPwd2").value.trim();
+
+            if (!user || !pwd || !pwd2) {
+                alert("请填写完整信息！");
+                return;
+            }
+            if (pwd !== pwd2) {
+                alert("两次密码不一致！");
+                return;
+            }
+
+            localStorage.setItem("username", user);
+            localStorage.setItem("password", pwd);
+            alert("注册成功！请登录");
+            
+            document.getElementById("regUser").value = "";
+            document.getElementById("regPwd").value = "";
+            document.getElementById("regPwd2").value = "";
+            location.href = "#login";
+        }
+
+        function userLogin() {
+            let loginUser = document.getElementById("loginUser").value.trim();
+            let loginPwd = document.getElementById("loginPwd").value.trim();
+
+            let user = localStorage.getItem("username");
+            let pwd = localStorage.getItem("password");
+
+            if (!user || !pwd) {
+                alert("您还未注册，请先注册！");
+                location.href = "#register";
+                return;
+            }
+
+            if (loginUser === user && loginPwd === pwd) {
+                alert("登录成功！欢迎你，" + user);
+                location.href = "#";
+            } else {
+                alert("账号或密码错误！");
+            }
+        }
+    </script>
+
+</body>
+
+</html>
